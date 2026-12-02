@@ -1,0 +1,34 @@
+server
+go-microservice
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+*.test
+*.out
+*.prof
+
+body.json
+*.log
+wrk_output.txt
+
+.env
+.env.local
+
+.vscode/
+# GoLand / IntelliJ IDEA
+.idea/
+*.iml
+# Vim
+*.swp
+*.swo
+# Sublime Text
+*.sublime-workspace
+
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
+Desktop.ini
